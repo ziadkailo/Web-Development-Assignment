@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration</title>
+</head>
+<body>
+    <h2 align="center">Registration</h2>
+
+    <form action="Thankyou.html" method="get">
+        <input type="hidden" name="user_id" value="1001">
+
+        <table border="1" align="center" width="650" cellpadding="5">
+            <tr><th colspan="2">Personal Data</th></tr>
+            <tr>
+                <td width="50%"><label for="fname">First Name</label></td>
+                <td><input type="text" id="fname" name="fname" required
+                           pattern="[A-Za-z\u0621-\u064A]+" title="Letters only"></td>
+            </tr>
+            <tr>
+                <td><label for="lname">Last Name</label></td>
+                <td><input type="text" id="lname" name="lname" required
+                           pattern="[A-Za-z\u0621-\u064A]+" title="Letters only"></td>
+            </tr>
+            <tr>
+                <td><label for="email">Email</label></td>
+                <td><input type="email" id="email" name="email" required
+                           placeholder="example@domain.com"
+                           pattern="[^@\s]+@[^@\s]+\.[^@\s]+"
+                           title="Enter a valid email, like example@domain.com"></td>
+            </tr>
+            <tr>
+                <td><label for="password">Password</label></td>
+                <td><input type="password" id="password" name="password" required
+                           placeholder="**********"
+                           pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^A-Za-z0-9]).{8,}"
+                           title="At least 8 characters: uppercase, lowercase, number and special character"></td>
+            </tr>
+            <tr>
+                <td><label for="repeat">Repeat Password</label></td>
+                <td><input type="password" id="repeat" name="repeat_password" required
+                           placeholder="**********"
+                           pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^A-Za-z0-9]).{8,}"
+                           title="At least 8 characters: uppercase, lowercase, number and special character"></td>
+            </tr>
+            <tr>
+                <td><label for="picture">Upload Picture</label></td>
+                <td><input type="file" id="picture" name="picture" accept="image/*"></td>
+            </tr>
+            <tr>
+                <td>Gender</td>
+                <td>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male</label><br>
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="faculty">Faculty</label></td>
+                <td>
+                    <select id="faculty" name="faculty">
+                        <option value="cs">Computer Science</option>
+                        <option value="eng">Engineering</option>
+                        <option value="med">Medicine</option>
+                        <option value="com">Commerce</option>
+                        <option value="arts">Arts</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="phone">Phone Number</label></td>
+                <td><input type="tel" id="phone" name="phone" required maxlength="11"
+                           pattern="01[0125][0-9]{8}"
+                           title="11 digits starting with 010, 011, 012 or 015"></td>
+            </tr>
+            <tr>
+                <td><label for="gpa">GPA</label></td>
+                <td><input type="number" id="gpa" name="gpa" required min="0.0" max="4.0" step="0.1"></td>
+            </tr>
+            <tr>
+                <td><label for="dob">Date of Birth</label></td>
+                <td><input type="date" id="dob" name="dob"></td>
+            </tr>
+            <tr><th colspan="2">Interests</th></tr>
+            <tr>
+                <td><label><input type="checkbox" name="interests" value="programming"> Programming</label></td>
+                <td><label><input type="checkbox" name="interests" value="drawing"> Drawing</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="interests" value="reading"> Reading</label></td>
+                <td><label><input type="checkbox" name="interests" value="football"> Playing Football</label></td>
+            </tr>
+            <tr>
+                <td><label><input type="checkbox" name="interests" value="swimming"> Swimming</label></td>
+                <td><label><input type="checkbox" name="interests" value="music"> Music</label></td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <label for="about"><b>About you</b></label><br>
+                    <textarea id="about" name="about" rows="3" cols="50"></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="OK">
+                    <input type="reset" value="Cancel">
+                </td>
+            </tr>
+        </table>
+
+        <p align="center">
+            <input type="checkbox" id="terms" name="terms" required>
+            <a href="terms.html" target="_blank">I agreed to the terms and conditions</a>
+        </p>
+    </form>
+</body>
+</html>
